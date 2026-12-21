@@ -8,6 +8,7 @@
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511991708356)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davi.henrick@outlook.com)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-8B6DFF?style=for-the-badge&logo=vercel&logoColor=white)](https://davihenrick-analytics.vercel.app)
+[![Nexus Intelligence](https://img.shields.io/badge/Site_da_Nexus-22D8E8?style=for-the-badge)](https://divisionhs.github.io/nexus-site/)
 
 </div>
 
@@ -15,7 +16,7 @@
 
 ## 👋 Sobre
 
-Transformo dado bruto em **painéis em que a gestão pode confiar**. Sou desenvolvedor Power BI e analista de dados, e atendo como PJ pela **Nexus Intelligence** em projetos de BI e engenharia de dados no setor farmacêutico (varejo, distribuidores e indústrias). Antes, construí indicadores de logística: frota e telemetria, e-commerce e última milha.
+Transformo dado bruto em **painéis em que a gestão pode confiar**. Sou desenvolvedor Power BI e analista de dados, e atendo como PJ pela [**Nexus Intelligence**](https://divisionhs.github.io/nexus-site/) em projetos de BI e engenharia de dados no setor farmacêutico (varejo, distribuidores e indústrias). Antes, construí indicadores de logística: frota e telemetria, e-commerce e última milha.
 
 Meu núcleo é **Power BI (Desktop e Service), DAX, Power Query e SQL**, com modelagem dimensional, testes numéricos contra a fonte e pipelines de dados na nuvem. Uso **Python** para automatizar cargas, tratar arquivos e anonimizar dados sensíveis antes de publicar qualquer caso.
 
@@ -122,7 +123,7 @@ Consultoria analítica: ociosidade operacional, capacidade por turno e régua de
 
 | Período | Onde | Papel | O que entreguei |
 |---|---|---|---|
-| 2026 até hoje | **Nexus Intelligence** | Consultor de dados (PJ) | Painéis e modelos em Power BI, pipeline no Azure e acompanhamento de acordos comerciais no setor farmacêutico |
+| 2026 até hoje | **[Nexus Intelligence](https://divisionhs.github.io/nexus-site/)** | Consultor de dados (PJ) | Painéis e modelos em Power BI, pipeline no Azure e acompanhamento de acordos comerciais no setor farmacêutico |
 | 2025 | **SuperFrio Logística** | Analista de Dados Pleno (Frota) | Indicadores de frota do zero, QR Code em mais de 200 caminhões e cruzamento de telemetria com manutenção |
 | 2024 a 2025 | **Anjun Express** | Analista de Dados Júnior | Relatórios unificados (de 3 horas para menos de 10 minutos) e pipeline de até 11 milhões de registros por dia |
 | 2020 a 2024 | **Dominalog Express** | Qualidade, Atendimento e Jovem Aprendiz | Migração de Excel para MySQL, dashboards com 12 atualizações por dia e automação de relatórios |
@@ -143,5 +144,6 @@ Aberto a **consultorias, projetos e contratos PJ** em Power BI, modelagem e enge
 
 [![LinkedIn](https://img.shields.io/badge/Falar_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davi-henrick/)
 [![WhatsApp](https://img.shields.io/badge/Chamar_no_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511991708356)
+[![Site da Nexus](https://img.shields.io/badge/Conhecer_a_Nexus-8B6DFF?style=for-the-badge)](https://divisionhs.github.io/nexus-site/)
 
 </div>
